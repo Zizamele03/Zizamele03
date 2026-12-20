@@ -1,6 +1,6 @@
 # Hi, I'm Zizamele 👋
 
-I'm a Computer Science graduate from the University of KwaZulu-Natal with a background in database development and software development.
+I'm a Computer Science graduate from the University of KwaZulu-Natal with a background in database & web development and software development.
 
 I enjoy building practical software solutions, working with data, and finding ways to simplify processes through technology.
 
